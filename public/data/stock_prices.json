@@ -57,7 +57,7 @@
     {
         "Ticker": "BBCA",
         "Date": "2021-12-01",
-        "Price": 6195.41
+        "Price": 6195.42
     },
     {
         "Ticker": "BBCA",
@@ -137,12 +137,12 @@
     {
         "Ticker": "BBCA",
         "Date": "2023-04-01",
-        "Price": 7985.26
+        "Price": 7985.25
     },
     {
         "Ticker": "BBCA",
         "Date": "2023-05-01",
-        "Price": 7985.26
+        "Price": 7985.25
     },
     {
         "Ticker": "BBCA",
@@ -212,17 +212,17 @@
     {
         "Ticker": "BBCA",
         "Date": "2024-07-01",
-        "Price": 9319.31
+        "Price": 9319.3
     },
     {
         "Ticker": "BBCA",
         "Date": "2024-08-01",
-        "Price": 9364.65
+        "Price": 9364.66
     },
     {
         "Ticker": "BBCA",
         "Date": "2024-09-01",
-        "Price": 9364.65
+        "Price": 9364.66
     },
     {
         "Ticker": "BBCA",
@@ -357,7 +357,7 @@
     {
         "Ticker": "BBCA",
         "Date": "2026-12-01",
-        "Price": 6175.0
+        "Price": 5950.0
     },
     {
         "Ticker": "BBRI",
@@ -717,7 +717,7 @@
     {
         "Ticker": "BBRI",
         "Date": "2026-12-01",
-        "Price": 3100.0
+        "Price": 3070.0
     },
     {
         "Ticker": "BMRI",
@@ -1077,7 +1077,7 @@
     {
         "Ticker": "BMRI",
         "Date": "2026-12-01",
-        "Price": 4040.0
+        "Price": 4000.0
     },
     {
         "Ticker": "BBNI",
@@ -1157,7 +1157,7 @@
     {
         "Ticker": "BBNI",
         "Date": "2022-04-01",
-        "Price": 3564.91
+        "Price": 3564.9
     },
     {
         "Ticker": "BBNI",
@@ -1197,7 +1197,7 @@
     {
         "Ticker": "BBNI",
         "Date": "2022-12-01",
-        "Price": 3564.91
+        "Price": 3564.9
     },
     {
         "Ticker": "BBNI",
@@ -1217,7 +1217,7 @@
     {
         "Ticker": "BBNI",
         "Date": "2023-04-01",
-        "Price": 3799.27
+        "Price": 3799.28
     },
     {
         "Ticker": "BBNI",
@@ -1437,7 +1437,7 @@
     {
         "Ticker": "BBNI",
         "Date": "2026-12-01",
-        "Price": 3650.0
+        "Price": 3620.0
     },
     {
         "Ticker": "BBTN",
@@ -1797,7 +1797,7 @@
     {
         "Ticker": "BBTN",
         "Date": "2026-12-01",
-        "Price": 1015.0
+        "Price": 1000.0
     },
     {
         "Ticker": "BDMN",
@@ -2157,7 +2157,7 @@
     {
         "Ticker": "BDMN",
         "Date": "2026-12-01",
-        "Price": 4950.0
+        "Price": 4940.0
     },
     {
         "Ticker": "PNBN",
@@ -2517,7 +2517,7 @@
     {
         "Ticker": "PNBN",
         "Date": "2026-12-01",
-        "Price": 800.0
+        "Price": 795.0
     },
     {
         "Ticker": "BJTM",
@@ -3297,7 +3297,7 @@
     {
         "Ticker": "BNGA",
         "Date": "2021-12-01",
-        "Price": 636.15
+        "Price": 636.16
     },
     {
         "Ticker": "BNGA",
@@ -3597,7 +3597,7 @@
     {
         "Ticker": "BNGA",
         "Date": "2026-12-01",
-        "Price": 1635.0
+        "Price": 1650.0
     },
     {
         "Ticker": "AMAG",
@@ -3957,7 +3957,7 @@
     {
         "Ticker": "AMAG",
         "Date": "2026-12-01",
-        "Price": 380.0
+        "Price": 374.0
     },
     {
         "Ticker": "TUGU",
@@ -4317,7 +4317,7 @@
     {
         "Ticker": "TUGU",
         "Date": "2026-12-01",
-        "Price": 1215.0
+        "Price": 1200.0
     },
     {
         "Ticker": "ADRO",
@@ -4677,7 +4677,7 @@
     {
         "Ticker": "ADRO",
         "Date": "2026-12-01",
-        "Price": 2600.0
+        "Price": 2610.0
     },
     {
         "Ticker": "ITMG",
@@ -4722,7 +4722,7 @@
     {
         "Ticker": "ITMG",
         "Date": "2021-09-01",
-        "Price": 9187.75
+        "Price": 9187.74
     },
     {
         "Ticker": "ITMG",
@@ -4747,7 +4747,7 @@
     {
         "Ticker": "ITMG",
         "Date": "2022-02-01",
-        "Price": 12464.4
+        "Price": 12464.39
     },
     {
         "Ticker": "ITMG",
@@ -4797,7 +4797,7 @@
     {
         "Ticker": "ITMG",
         "Date": "2022-12-01",
-        "Price": 22706.62
+        "Price": 22706.61
     },
     {
         "Ticker": "ITMG",
@@ -4812,7 +4812,7 @@
     {
         "Ticker": "ITMG",
         "Date": "2023-03-01",
-        "Price": 22924.8
+        "Price": 22924.81
     },
     {
         "Ticker": "ITMG",
@@ -4852,7 +4852,7 @@
     {
         "Ticker": "ITMG",
         "Date": "2023-11-01",
-        "Price": 18570.24
+        "Price": 18570.23
     },
     {
         "Ticker": "ITMG",
@@ -4882,7 +4882,7 @@
     {
         "Ticker": "ITMG",
         "Date": "2024-05-01",
-        "Price": 20178.26
+        "Price": 20178.27
     },
     {
         "Ticker": "ITMG",
@@ -4892,7 +4892,7 @@
     {
         "Ticker": "ITMG",
         "Date": "2024-07-01",
-        "Price": 21248.78
+        "Price": 21248.79
     },
     {
         "Ticker": "ITMG",
@@ -5097,7 +5097,7 @@
     {
         "Ticker": "PTBA",
         "Date": "2021-12-01",
-        "Price": 1190.53
+        "Price": 1190.52
     },
     {
         "Ticker": "PTBA",
@@ -5397,7 +5397,7 @@
     {
         "Ticker": "PTBA",
         "Date": "2026-12-01",
-        "Price": 3150.0
+        "Price": 3200.0
     },
     {
         "Ticker": "HRUM",
@@ -6117,7 +6117,7 @@
     {
         "Ticker": "INDY",
         "Date": "2026-12-01",
-        "Price": 1675.0
+        "Price": 1690.0
     },
     {
         "Ticker": "MEDC",
@@ -6477,7 +6477,7 @@
     {
         "Ticker": "MEDC",
         "Date": "2026-12-01",
-        "Price": 1295.0
+        "Price": 1265.0
     },
     {
         "Ticker": "AKRA",
@@ -6522,7 +6522,7 @@
     {
         "Ticker": "AKRA",
         "Date": "2021-09-01",
-        "Price": 612.91
+        "Price": 612.92
     },
     {
         "Ticker": "AKRA",
@@ -6837,7 +6837,7 @@
     {
         "Ticker": "AKRA",
         "Date": "2026-12-01",
-        "Price": 1255.0
+        "Price": 1265.0
     },
     {
         "Ticker": "MBAP",
@@ -6952,7 +6952,7 @@
     {
         "Ticker": "MBAP",
         "Date": "2022-11-01",
-        "Price": 5796.86
+        "Price": 5796.87
     },
     {
         "Ticker": "MBAP",
@@ -7197,7 +7197,7 @@
     {
         "Ticker": "MBAP",
         "Date": "2026-12-01",
-        "Price": 1845.0
+        "Price": 1835.0
     },
     {
         "Ticker": "PGAS",
@@ -7257,7 +7257,7 @@
     {
         "Ticker": "PGAS",
         "Date": "2021-12-01",
-        "Price": 875.12
+        "Price": 875.11
     },
     {
         "Ticker": "PGAS",
@@ -7557,7 +7557,7 @@
     {
         "Ticker": "PGAS",
         "Date": "2026-12-01",
-        "Price": 1600.0
+        "Price": 1590.0
     },
     {
         "Ticker": "POWR",
@@ -7917,7 +7917,7 @@
     {
         "Ticker": "POWR",
         "Date": "2026-12-01",
-        "Price": 900.0
+        "Price": 880.0
     },
     {
         "Ticker": "CTBN",
@@ -8277,7 +8277,7 @@
     {
         "Ticker": "CTBN",
         "Date": "2026-12-01",
-        "Price": 2120.0
+        "Price": 2150.0
     },
     {
         "Ticker": "GEMS",
@@ -8462,7 +8462,7 @@
     {
         "Ticker": "GEMS",
         "Date": "2024-01-01",
-        "Price": 4258.53
+        "Price": 4258.52
     },
     {
         "Ticker": "GEMS",
@@ -8997,7 +8997,7 @@
     {
         "Ticker": "UNVR",
         "Date": "2026-12-01",
-        "Price": 1665.0
+        "Price": 1650.0
     },
     {
         "Ticker": "ICBP",
@@ -9357,7 +9357,7 @@
     {
         "Ticker": "ICBP",
         "Date": "2026-12-01",
-        "Price": 7200.0
+        "Price": 7225.0
     },
     {
         "Ticker": "INDF",
@@ -10077,7 +10077,7 @@
     {
         "Ticker": "MYOR",
         "Date": "2026-12-01",
-        "Price": 1510.0
+        "Price": 1500.0
     },
     {
         "Ticker": "AMRT",
@@ -10282,7 +10282,7 @@
     {
         "Ticker": "AMRT",
         "Date": "2024-05-01",
-        "Price": 2507.13
+        "Price": 2507.14
     },
     {
         "Ticker": "AMRT",
@@ -10327,7 +10327,7 @@
     {
         "Ticker": "AMRT",
         "Date": "2025-02-01",
-        "Price": 2081.4
+        "Price": 2081.39
     },
     {
         "Ticker": "AMRT",
@@ -10437,7 +10437,7 @@
     {
         "Ticker": "AMRT",
         "Date": "2026-12-01",
-        "Price": 1060.0
+        "Price": 1055.0
     },
     {
         "Ticker": "HMSP",
@@ -10797,7 +10797,7 @@
     {
         "Ticker": "HMSP",
         "Date": "2026-12-01",
-        "Price": 675.0
+        "Price": 650.0
     },
     {
         "Ticker": "GGRM",
@@ -10902,7 +10902,7 @@
     {
         "Ticker": "GGRM",
         "Date": "2022-09-01",
-        "Price": 19720.5
+        "Price": 19720.51
     },
     {
         "Ticker": "GGRM",
@@ -11157,7 +11157,7 @@
     {
         "Ticker": "GGRM",
         "Date": "2026-12-01",
-        "Price": 17000.0
+        "Price": 17400.0
     },
     {
         "Ticker": "ROTI",
@@ -11587,7 +11587,7 @@
     {
         "Ticker": "KLBF",
         "Date": "2022-02-01",
-        "Price": 1471.89
+        "Price": 1471.9
     },
     {
         "Ticker": "KLBF",
@@ -12237,7 +12237,7 @@
     {
         "Ticker": "MIKA",
         "Date": "2026-12-01",
-        "Price": 1485.0
+        "Price": 1460.0
     },
     {
         "Ticker": "LPPF",
@@ -12597,7 +12597,7 @@
     {
         "Ticker": "LPPF",
         "Date": "2026-12-01",
-        "Price": 1665.0
+        "Price": 1670.0
     },
     {
         "Ticker": "MPMX",
@@ -12957,7 +12957,7 @@
     {
         "Ticker": "MPMX",
         "Date": "2026-12-01",
-        "Price": 1065.0
+        "Price": 1070.0
     },
     {
         "Ticker": "SMSM",
@@ -13012,7 +13012,7 @@
     {
         "Ticker": "SMSM",
         "Date": "2021-11-01",
-        "Price": 921.46
+        "Price": 921.47
     },
     {
         "Ticker": "SMSM",
@@ -13027,7 +13027,7 @@
     {
         "Ticker": "SMSM",
         "Date": "2022-02-01",
-        "Price": 921.46
+        "Price": 921.47
     },
     {
         "Ticker": "SMSM",
@@ -13107,7 +13107,7 @@
     {
         "Ticker": "SMSM",
         "Date": "2023-06-01",
-        "Price": 1346.65
+        "Price": 1346.64
     },
     {
         "Ticker": "SMSM",
@@ -13317,7 +13317,7 @@
     {
         "Ticker": "SMSM",
         "Date": "2026-12-01",
-        "Price": 1695.0
+        "Price": 1685.0
     },
     {
         "Ticker": "AUTO",
@@ -14757,7 +14757,7 @@
     {
         "Ticker": "ACES",
         "Date": "2026-12-01",
-        "Price": 364.0
+        "Price": 358.0
     },
     {
         "Ticker": "JPFA",
@@ -14992,7 +14992,7 @@
     {
         "Ticker": "JPFA",
         "Date": "2024-11-01",
-        "Price": 1472.59
+        "Price": 1472.58
     },
     {
         "Ticker": "JPFA",
@@ -15117,7 +15117,7 @@
     {
         "Ticker": "JPFA",
         "Date": "2026-12-01",
-        "Price": 1485.0
+        "Price": 1450.0
     },
     {
         "Ticker": "WIIM",
@@ -16197,7 +16197,7 @@
     {
         "Ticker": "MAIN",
         "Date": "2026-12-01",
-        "Price": 550.0
+        "Price": 555.0
     },
     {
         "Ticker": "MLBI",
@@ -16207,7 +16207,7 @@
     {
         "Ticker": "MLBI",
         "Date": "2021-02-01",
-        "Price": 5840.74
+        "Price": 5840.75
     },
     {
         "Ticker": "MLBI",
@@ -16347,7 +16347,7 @@
     {
         "Ticker": "MLBI",
         "Date": "2023-06-01",
-        "Price": 6300.31
+        "Price": 6300.3
     },
     {
         "Ticker": "MLBI",
@@ -16362,12 +16362,12 @@
     {
         "Ticker": "MLBI",
         "Date": "2023-09-01",
-        "Price": 6448.98
+        "Price": 6448.99
     },
     {
         "Ticker": "MLBI",
         "Date": "2023-10-01",
-        "Price": 6151.62
+        "Price": 6151.63
     },
     {
         "Ticker": "MLBI",
@@ -16917,7 +16917,7 @@
     {
         "Ticker": "SGRO",
         "Date": "2026-12-01",
-        "Price": 3930.0
+        "Price": 4070.0
     },
     {
         "Ticker": "LSIP",
@@ -17637,7 +17637,7 @@
     {
         "Ticker": "TLKM",
         "Date": "2026-12-01",
-        "Price": 2070.0
+        "Price": 2080.0
     },
     {
         "Ticker": "ISAT",
@@ -17672,7 +17672,7 @@
     {
         "Ticker": "ISAT",
         "Date": "2021-07-01",
-        "Price": 1102.52
+        "Price": 1102.51
     },
     {
         "Ticker": "ISAT",
@@ -17997,7 +17997,7 @@
     {
         "Ticker": "ISAT",
         "Date": "2026-12-01",
-        "Price": 1470.0
+        "Price": 1450.0
     },
     {
         "Ticker": "EXCL",
@@ -18357,7 +18357,7 @@
     {
         "Ticker": "EXCL",
         "Date": "2026-12-01",
-        "Price": 1810.0
+        "Price": 1835.0
     },
     {
         "Ticker": "ANTM",
@@ -18717,7 +18717,7 @@
     {
         "Ticker": "ANTM",
         "Date": "2026-12-01",
-        "Price": 2740.0
+        "Price": 2800.0
     },
     {
         "Ticker": "INCO",
@@ -18927,7 +18927,7 @@
     {
         "Ticker": "INCO",
         "Date": "2024-06-01",
-        "Price": 4086.23
+        "Price": 4086.22
     },
     {
         "Ticker": "INCO",
@@ -18957,7 +18957,7 @@
     {
         "Ticker": "INCO",
         "Date": "2024-12-01",
-        "Price": 3505.25
+        "Price": 3505.24
     },
     {
         "Ticker": "INCO",
@@ -19077,7 +19077,7 @@
     {
         "Ticker": "INCO",
         "Date": "2026-12-01",
-        "Price": 3820.0
+        "Price": 3770.0
     },
     {
         "Ticker": "TINS",
@@ -19437,7 +19437,7 @@
     {
         "Ticker": "TINS",
         "Date": "2026-12-01",
-        "Price": 3180.0
+        "Price": 3270.0
     },
     {
         "Ticker": "SMGR",
@@ -19467,7 +19467,7 @@
     {
         "Ticker": "SMGR",
         "Date": "2021-06-01",
-        "Price": 8232.25
+        "Price": 8232.26
     },
     {
         "Ticker": "SMGR",
@@ -19487,7 +19487,7 @@
     {
         "Ticker": "SMGR",
         "Date": "2021-10-01",
-        "Price": 7885.63
+        "Price": 7885.64
     },
     {
         "Ticker": "SMGR",
@@ -19797,7 +19797,7 @@
     {
         "Ticker": "SMGR",
         "Date": "2026-12-01",
-        "Price": 1560.0
+        "Price": 1535.0
     },
     {
         "Ticker": "INTP",
@@ -20157,7 +20157,7 @@
     {
         "Ticker": "INTP",
         "Date": "2026-12-01",
-        "Price": 6225.0
+        "Price": 6300.0
     },
     {
         "Ticker": "AVIA",
@@ -20462,7 +20462,7 @@
     {
         "Ticker": "AVIA",
         "Date": "2026-12-01",
-        "Price": 334.0
+        "Price": 338.0
     },
     {
         "Ticker": "ASII",
@@ -20822,7 +20822,7 @@
     {
         "Ticker": "ASII",
         "Date": "2026-12-01",
-        "Price": 5775.0
+        "Price": 5575.0
     },
     {
         "Ticker": "UNTR",
@@ -20897,7 +20897,7 @@
     {
         "Ticker": "UNTR",
         "Date": "2022-03-01",
-        "Price": 14895.56
+        "Price": 14895.57
     },
     {
         "Ticker": "UNTR",
@@ -20912,7 +20912,7 @@
     {
         "Ticker": "UNTR",
         "Date": "2022-06-01",
-        "Price": 17079.3
+        "Price": 17079.29
     },
     {
         "Ticker": "UNTR",
@@ -20952,7 +20952,7 @@
     {
         "Ticker": "UNTR",
         "Date": "2023-02-01",
-        "Price": 17194.73
+        "Price": 17194.74
     },
     {
         "Ticker": "UNTR",
@@ -20982,7 +20982,7 @@
     {
         "Ticker": "UNTR",
         "Date": "2023-08-01",
-        "Price": 20005.56
+        "Price": 20005.57
     },
     {
         "Ticker": "UNTR",
@@ -21002,7 +21002,7 @@
     {
         "Ticker": "UNTR",
         "Date": "2023-12-01",
-        "Price": 17874.93
+        "Price": 17874.94
     },
     {
         "Ticker": "UNTR",
@@ -21122,7 +21122,7 @@
     {
         "Ticker": "UNTR",
         "Date": "2025-12-01",
-        "Price": 27963.66
+        "Price": 27963.65
     },
     {
         "Ticker": "UNTR",
@@ -21182,7 +21182,7 @@
     {
         "Ticker": "UNTR",
         "Date": "2026-12-01",
-        "Price": 24750.0
+        "Price": 25000.0
     },
     {
         "Ticker": "JSMR",
@@ -21542,7 +21542,7 @@
     {
         "Ticker": "JSMR",
         "Date": "2026-12-01",
-        "Price": 2620.0
+        "Price": 2650.0
     },
     {
         "Ticker": "SMDR",
@@ -21902,7 +21902,7 @@
     {
         "Ticker": "SMDR",
         "Date": "2026-12-01",
-        "Price": 324.0
+        "Price": 322.0
     },
     {
         "Ticker": "TMAS",
@@ -22262,7 +22262,7 @@
     {
         "Ticker": "TMAS",
         "Date": "2026-12-01",
-        "Price": 116.0
+        "Price": 115.0
     },
     {
         "Ticker": "HEXA",
@@ -23342,7 +23342,7 @@
     {
         "Ticker": "BIRD",
         "Date": "2026-12-01",
-        "Price": 1480.0
+        "Price": 1485.0
     },
     {
         "Ticker": "JTPE",
@@ -23812,7 +23812,7 @@
     {
         "Ticker": "IPCC",
         "Date": "2022-10-01",
-        "Price": 332.42
+        "Price": 332.43
     },
     {
         "Ticker": "IPCC",
@@ -24062,7 +24062,7 @@
     {
         "Ticker": "IPCC",
         "Date": "2026-12-01",
-        "Price": 1000.0
+        "Price": 995.0
     },
     {
         "Ticker": "ASGR",
@@ -24422,7 +24422,7 @@
     {
         "Ticker": "ASGR",
         "Date": "2026-12-01",
-        "Price": 2340.0
+        "Price": 2300.0
     },
     {
         "Ticker": "SCCO",
@@ -24442,12 +24442,12 @@
     {
         "Ticker": "SCCO",
         "Date": "2021-04-01",
-        "Price": 9816.45
+        "Price": 9816.44
     },
     {
         "Ticker": "SCCO",
         "Date": "2021-05-01",
-        "Price": 9903.32
+        "Price": 9903.31
     },
     {
         "Ticker": "SCCO",
@@ -24472,7 +24472,7 @@
     {
         "Ticker": "SCCO",
         "Date": "2021-10-01",
-        "Price": 9181.48
+        "Price": 9181.49
     },
     {
         "Ticker": "SCCO",
@@ -24492,7 +24492,7 @@
     {
         "Ticker": "SCCO",
         "Date": "2022-02-01",
-        "Price": 8853.58
+        "Price": 8853.57
     },
     {
         "Ticker": "SCCO",
@@ -24517,7 +24517,7 @@
     {
         "Ticker": "SCCO",
         "Date": "2022-07-01",
-        "Price": 8590.58
+        "Price": 8590.59
     },
     {
         "Ticker": "SCCO",
@@ -24782,7 +24782,7 @@
     {
         "Ticker": "SCCO",
         "Date": "2026-12-01",
-        "Price": 2640.0
+        "Price": 2600.0
     },
     {
         "Ticker": "IPCM",
@@ -25502,7 +25502,7 @@
     {
         "Ticker": "TOTL",
         "Date": "2026-12-01",
-        "Price": 1160.0
+        "Price": 1165.0
     },
     {
         "Ticker": "PWON",
@@ -25862,7 +25862,7 @@
     {
         "Ticker": "PWON",
         "Date": "2026-12-01",
-        "Price": 326.0
+        "Price": 324.0
     },
     {
         "Ticker": "CTRA",
@@ -25992,7 +25992,7 @@
     {
         "Ticker": "CTRA",
         "Date": "2023-02-01",
-        "Price": 873.99
+        "Price": 873.98
     },
     {
         "Ticker": "CTRA",
@@ -26222,7 +26222,7 @@
     {
         "Ticker": "CTRA",
         "Date": "2026-12-01",
-        "Price": 466.0
+        "Price": 462.0
     },
     {
         "Ticker": "DMAS",
@@ -26582,7 +26582,7 @@
     {
         "Ticker": "DMAS",
         "Date": "2026-12-01",
-        "Price": 168.0
+        "Price": 165.0
     },
     {
         "Ticker": "PLIN",
@@ -26707,7 +26707,7 @@
     {
         "Ticker": "PLIN",
         "Date": "2023-01-01",
-        "Price": 1599.94
+        "Price": 1599.95
     },
     {
         "Ticker": "PLIN",
